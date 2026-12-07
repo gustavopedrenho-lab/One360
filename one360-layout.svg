@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#101414"/>
+<text x="78" y="92" fill="#f4f4f4" font-family="Arial" font-size="26">Pins</text>
+<g font-family="Arial" font-size="18">
+  <rect x="80" y="145" width="150" height="150" fill="#2869a5"/><text x="100" y="275" fill="white">GAME 01</text>
+  <rect x="238" y="145" width="150" height="150" fill="#24a34a"/><text x="258" y="275" fill="white">OneGuide</text>
+  <rect x="396" y="145" width="150" height="150" fill="#0b9b92"/><text x="416" y="275" fill="white">UPLOAD</text>
+  <rect x="554" y="145" width="150" height="150" fill="#98283c"/><text x="574" y="275" fill="white">VIDEO</text>
+  <rect x="80" y="303" width="150" height="150" fill="#299cc4"/><text x="100" y="432" fill="white">BROWSER</text>
+  <rect x="238" y="303" width="150" height="150" fill="#31383b"/><text x="258" y="432" fill="white">GAME 02</text>
+  <rect x="396" y="303" width="150" height="150" fill="#31383b"/><text x="416" y="432" fill="white">GAME 03</text>
+  <rect x="554" y="303" width="150" height="150" fill="#24a34a"/><text x="574" y="432" fill="white">MUSIC</text>
+  <rect x="730" y="145" width="150" height="150" fill="#24a34a"/><text x="750" y="275" fill="white">ACHIEVEMENTS</text>
+  <rect x="888" y="145" width="150" height="150" fill="#24a34a"/><text x="908" y="275" fill="white">PEOPLE</text>
+  <rect x="1046" y="145" width="150" height="150" fill="#24a34a"/><text x="1066" y="275" fill="white">ALERTS</text>
+  <rect x="730" y="303" width="150" height="150" fill="#24a34a"/><text x="750" y="432" fill="white">DISPLAY</text>
+  <rect x="888" y="303" width="150" height="150" fill="#24a34a"/><text x="908" y="432" fill="white">SEARCH</text>
+  <rect x="1046" y="303" width="150" height="150" fill="#24a34a"/><text x="1066" y="432" fill="white">DISC</text>
+  <rect x="730" y="461" width="150" height="150" fill="#24a34a"/><text x="750" y="590" fill="white">NETWORK</text>
+  <rect x="888" y="461" width="150" height="150" fill="#24a34a"/><text x="908" y="590" fill="white">SETTINGS</text>
+  <rect x="1046" y="461" width="150" height="150" fill="#24a34a"/><text x="1066" y="590" fill="white">COLLECTION</text>
+</g>
+<rect x="1042" y="141" width="158" height="158" fill="none" stroke="white" stroke-width="5"/>
+<text x="80" y="670" fill="#9ba5a5" font-family="Arial" font-size="16">ONE360 — layout concept only / milestone 002+</text>
+</svg>
